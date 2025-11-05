@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — BusinessName</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">BusinessName</a>
+    <button id="nav-toggle-2" aria-label="Toggle menu">☰</button>
+    <nav id="main-nav-2" class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html" class="active">About</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html" class="btn-outline">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <section class="about-hero">
+    <h1>About BusinessName</h1>
+    <p>We are a team of dedicated developers and designers building modern web and mobile solutions for small businesses, startups, and entrepreneurs.</p>
+  </section>
+
+  <section class="team">
+    <h2>Our Approach</h2>
+    <p>We focus on fast delivery, clean design, and easy-to-use websites. Every site we make is responsive, SEO-friendly, and optimized for performance.</p>
+  </section>
+
+  <section class="process">
+    <h2>How We Work</h2>
+    <ol>
+      <li>Discuss & plan (requirements)</li>
+      <li>Design & develop (HTML/CSS/JS)</li>
+      <li>Deploy and handover</li>
+      <li>Support & maintenance</li>
+    </ol>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year2"></span> BusinessName</p>
+  </div>
+</footer>
+
+<script>document.getElementById('year2').textContent = new Date().getFullYear();</script>
+<script src="js/main.js"></script>
+</body>
+</html>

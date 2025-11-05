@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — BusinessName</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">BusinessName</a>
+    <button id="nav-toggle-5" aria-label="Toggle menu">☰</button>
+    <nav id="main-nav-5" class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html" class="active btn-outline">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <h1>Contact Us</h1>
+  <p>Fill the form or message us on WhatsApp.</p>
+
+  <!-- Using FormSubmit (no backend needed). Replace YOUR_EMAIL with client's email. -->
+  <form action="https://formsubmit.co/YOUR_EMAIL@example.com" method="POST" class="contact-form">
+    <input type="hidden" name="_captcha" value="false">
+    <label>
+      <span>Name</span>
+      <input type="text" name="name" required>
+    </label>
+    <label>
+      <span>Email</span>
+      <input type="email" name="email" required>
+    </label>
+    <label>
+      <span>Message</span>
+      <textarea name="message" rows="5" required></textarea>
+    </label>
+    <button type="submit" class="btn-primary">Send Message</button>
+  </form>
+
+  <div class="contact-info">
+    <p><strong>Phone:</strong> <a href="tel:+919000000000">+91 90000 00000</a></p>
+    <p><strong>Address:</strong> Your Street, Ahmedabad, India</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>© <span id="year5"></span> BusinessName</p>
+  </div>
+</footer>
+
+<script>document.getElementById('year5').textContent = new Date().getFullYear();</script>
+<script src="js/main.js"></script>
+</body>
+</html>
